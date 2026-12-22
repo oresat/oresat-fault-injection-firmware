@@ -5,7 +5,8 @@ This is testing firmware targeting a Rpi Pico. It is designed to be a testing ri
 ## Circuit Set Up
 
 The easiest way to do this is by putting the pico on a breadboard.
-The pico i2c0 and i2c1 need to be on the same i2c bus. The fault injection board needs to have it's scl-gpios and sda-gpios hooked up to this bus.
+The pico i2c0 and i2c1 need to be on the same i2c bus.
+The fault injection board needs to have it's scl-gpios and sda-gpios hooked up to this bus, and the reset-gpios wired to the Pico's GPIO6.
 There also needs to be an LED on the pico's gpio22.
 
 ![Example Wiring Setup](pics/picohanger.jpg)
