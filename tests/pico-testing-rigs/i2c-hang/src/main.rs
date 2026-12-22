@@ -132,7 +132,6 @@ async fn main(spawner: Spawner) {
     let controller = i2c::I2c::new_async(p.I2C0, c_scl, c_sda, Irqs, config);
 
     spawner.spawn(unwrap!(controller_task(controller)));
-    spawner.spawn(unwrap!(blink_led(p.PIN_25)));
 
     let mut rst_in = Input::new(p.PIN_6, embassy_rp::gpio::Pull::Up);
     let mut rst_led = Output::new(p.PIN_22, embassy_rp::gpio::Level::Low);
