@@ -1,6 +1,0 @@
-board:
-  name: mcxn947_breakoutcard
-  full_name: Oresat MCXN947 Breakout Card
-  vendor: nxp
-  socs:
-    - name: mcxn947
