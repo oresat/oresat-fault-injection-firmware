@@ -1,4 +1,3 @@
-
 /dts-v1/;
 
 #include "mcxn947_protocard_mcxn947_cpu0.dtsi"

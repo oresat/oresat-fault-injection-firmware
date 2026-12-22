@@ -5,6 +5,7 @@
  */
 
 /* Common dts file to enable supported features for CPU 0.
+*
  * This file is included by both the default variant
  * which is run from internal flash and the QSPI variant.
  */
